@@ -40,7 +40,7 @@ jobs:
           push: true
           file: Dockerfile.${{ matrix.distribution }}_master
           tags: ${{ steps.meta.outputs.tags }}
-          cache-from: type=gha
+          no-cache: true
           cache-to: type=gha,mode=max
   test:
     needs:
